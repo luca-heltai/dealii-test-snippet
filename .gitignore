@@ -1,0 +1,5 @@
+.dealii_output_file
+.clang-format
+.vscode
+.cache
+snippet.cc
